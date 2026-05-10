@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#FAF7F2" />
+  <title>思考の壁打ち場 — AI壁打ち・思考整理・詰まりの言語化</title>
+  <meta name="description" content="AIと壁打ちしながら、考えが詰まる場所を言語化する観察ノート。note風の読みやすさで、ちょっと知的に。" />
+
+  <!-- ================================================== -->
+  <!-- Google Analytics 4 (GA4) 導入箇所 -->
+  <!-- 「G-XXXXXXXXXX」を自分の測定IDに置き換えてコメントを外してください -->
+  <!--
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+  -->
+  <!-- ================================================== -->
+
+  <!-- ================================================== -->
+  <!-- Microsoft Clarity 導入箇所 -->
+  <!-- 「XXXXXXXXXX」を自分のClarity Project IDに置き換えてコメントを外してください -->
+  <!--
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "XXXXXXXXXX");
+  </script>
+  -->
+  <!-- ================================================== -->
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- スクロール進捗バー（記事ページのみJSで表示） -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true">
+    <div class="scroll-progress__bar" id="scrollBar"></div>
+    <span class="scroll-progress__label" id="scrollLabel">0%</span>
+  </div>
+
+  <header class="site-header">
+    <a href="#" class="site-header__logo" id="logoLink">思考の壁打ち場</a>
+    <p class="site-header__tag">AI壁打ち・思考整理・詰まりの言語化</p>
+  </header>
+
+  <main id="main">
+
+    <!-- ============== 記事一覧ビュー ============== -->
+    <section id="listView" class="view">
+
+      <section class="hero">
+        <h1 class="hero__title">
+          考えが詰まったときに、<br />
+          一緒に言葉を探す場所。
+        </h1>
+        <p class="hero__sub">
+          AIと壁打ちしながら、頭の奥にあるモヤモヤを言葉にする。<br />
+          ここは「観察と改善を続けるための実験場」です。
+        </p>
+      </section>
+
+      <nav class="tags" id="tagFilter" aria-label="タグで絞り込み">
+        <!-- JSで生成 -->
+      </nav>
+
+      <h2 class="section-title">記事一覧</h2>
+      <ul class="article-list" id="articleList">
+        <!-- JSで生成 -->
+      </ul>
+
+      <section class="cta-block">
+        <h2 class="cta-block__title">あなたの「言葉にならないモヤモヤ」、<br />一緒に壁打ちしませんか？</h2>
+        <p class="cta-block__sub">うまく言えない違和感を、AIと一緒にゆっくり言葉にしていきます。</p>
+        <button class="cta-block__btn" data-cta="list-cta">壁打ちを依頼する</button>
+      </section>
+
+    </section>
+
+    <!-- ============== 記事詳細ビュー ============== -->
+    <article id="articleView" class="view view--hidden" aria-hidden="true">
+      <!-- JSで生成 -->
+    </article>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> 思考の壁打ち場 / AI壁打ち・思考整理の観察ノート</p>
+  </footer>
+
+  <!-- スマホ固定下部ボタン -->
+  <div class="bottom-cta" id="bottomCta" role="region" aria-label="ページ下部アクション">
+    <button class="bottom-cta__btn bottom-cta__btn--ghost" id="saveBtn" aria-label="この記事を保存">
+      <span class="bottom-cta__icon">★</span><span>保存</span>
+    </button>
+    <button class="bottom-cta__btn bottom-cta__btn--primary" id="ctaBtn">
+      壁打ちを依頼する
+    </button>
+  </div>
+
+  <!-- 保存トースト -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
